@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-genoffice-pdf"
+version = "0.1.0"
+category = "productivity"
+description = "SigmaOS GenOffice — PDF viewer and editor component"
