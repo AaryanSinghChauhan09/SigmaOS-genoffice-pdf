@@ -1,6 +1,6 @@
 ---
 name: sigmaos-genoffice-pdf-maintenance
-description: Maintain SigmaOS-genoffice-pdf (system): SigmaOS GenOffice — PDF viewer and editor component
+description: "Maintain SigmaOS-genoffice-pdf (system): SigmaOS GenOffice — PDF viewer and editor component"
 ---
 
 # SigmaOS-genoffice-pdf Maintenance & Parity Skill
