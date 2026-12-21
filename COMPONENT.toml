@@ -2,7 +2,7 @@
 name = "SigmaOS-genoffice-pdf"
 version = "0.1.0"
 category = "productivity"
-description = "SigmaOS GenOffice — PDF viewer and editor component"
+description = "GenOffice PDF editor library"
 
 [consolidation]
 status = "consolidated"
