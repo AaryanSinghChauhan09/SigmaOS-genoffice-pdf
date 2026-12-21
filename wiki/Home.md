@@ -4,7 +4,7 @@ SigmaOS GenOffice — PDF viewer and editor component
 
 ## Overview
 
-`SigmaOS-genoffice-pdf` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-genoffice-pdf` — GenOffice PDF editor library. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 
