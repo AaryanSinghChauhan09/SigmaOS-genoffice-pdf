@@ -3,7 +3,7 @@ name = "sigmaos_genoffice_pdf"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS GenOffice — PDF viewer and editor component"
+description = "GenOffice PDF editor library"
 
 [[bin]]
 name = "genoffice-pdf"
