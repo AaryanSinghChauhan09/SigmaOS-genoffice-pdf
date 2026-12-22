@@ -1,6 +1,6 @@
 # SigmaOS-genoffice-pdf
 
-- **Description:** SigmaOS GenOffice — PDF viewer and editor component
+- **Description:** GenOffice PDF editor library
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~387 non-empty LOC
 - **Tests:** none detected
